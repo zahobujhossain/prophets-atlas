@@ -1,0 +1,6 @@
+{
+  "name": "Prophets Atlas",
+  "description": "An interactive 3D historical and geographical atlas of the 25 prophets mentioned by name in the Holy Quran, distinguishing Quranic evidence, authentic Hadith, scholarly interpretation, and geographical certainty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

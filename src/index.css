@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Serif Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Amiri", "Traditional Arabic", serif;
+  --font-bengali: "Noto Serif Bengali", "Plus Jakarta Sans", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0B0B0D;
+  --color-basalt: #131316;
+  --color-stone-surface: #1A191D;
+  --color-stone-border: #2C2924;
+  --color-gold: #D6AD60;
+  --color-gold-bright: #E5C27D;
+  --color-gold-muted: #9E8048;
+  --color-emerald-deep: #09251D;
+  --color-emerald-mid: #103A2E;
+  --color-parchment: #EAE4D9;
+  --color-sandstone: #B8AD9B;
+  --color-muted-stone: #8C8375;
+}
+
+@layer base {
+  html {
+    background-color: #0B0B0D;
+    color: #EAE4D9;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0B0B0D;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  line-height: 1.85;
+}
+
+.font-bengali {
+  font-family: var(--font-bengali);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for museum panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111114;
+}
+::-webkit-scrollbar-thumb {
+  background: #332E27;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D6AD60;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
